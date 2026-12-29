@@ -280,7 +280,7 @@ if not Hub.current() then return end
 local queueonteleport = queue_on_teleport or (fluxus and fluxus.queue_on_teleport)
 if queueonteleport then
     queueonteleport([[
-        loadstring(game:HttpGet("https://raw.githubusercontent.com/Bori9931/ugfon/main/sonnet.lua?t=" .. tostring(DateTime.now().UnixTimestampMillis)))()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/BORIDupe/Ugfon/refs/heads/main/sonnet.lua"))()
     ]])
 end
 local playerDeadline = os.clock() + 120
